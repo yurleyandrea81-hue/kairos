@@ -1,0 +1,121 @@
+KAIROS
+
+
+LOGIN:
+
+REGISTRARSE
+
+NOMBRE
+CARGO
+AREA
+CORREO
+TELEFONO
+CONTRASEÑA
+
+INICIAR SECION
+
+panel con 3 recuadros flotantes: empleado, rrhh, gerente.
+
+empleado
+nombre
+contraseña
+
+rrhh
+código generado por programador
+
+gerente
+código generado por programador
+
+---------------------------------------------------------------------------------------------------------------------------------------
+gerente:
+
+pendientes (solicitudes que no a aprobado o denegado)
+aprobados
+denegados
+
+reportes (cuantos permisos, cuantos en vacaciones, cuantos incapacitados) exportables
+permisos por mes
+nivel de ausencias
+empleados ausentes hoy
+alertas (muchas ausencias)
+canvas de ausencias con filtros de área y carga, incluir historial de permisos al presionar sibre algún nombre de empleado
+
+botones para aprobar y denegar 
+comentarios (opcional)
+
+
+RRHH:
+
+pendientes por revisar si la documentación es correcta
+botón: enviar a gerencia
+botón: incorrecta (enviar notificación a empleado: solicitud incorrecta)
+
+pendientes por notificar
+notificados
+aprobados
+rechazados
+gestión de empleados (acceso a base de datos para eliminar empleados( debe quedar un registro de porque se elimina al empleado) y asignar roles)
+control de vacaciones y días disponible (cuantos días libres y vacaciones les queda a cada empleado de su tiempo vacacional, descontar días al aprobar vacaciones o días libres, y notificación de los que están prontos a salir a vacaciones)
+
+reportes:
+ausentismo por áreas
+tendencias mensuales
+empleados con mas permisos por mes
+al finalizar el año generar un reporte anual
+
+botón: notificar
+
+
+empleado:
+
+tarjetas horizontales en la parte de arriba que digan cuantos permisos pendientes, aprobados y rechazados tiene.
+lista tipo tarjetas con las ultimas solicitudes realizadas.
+días disponibles calendario
+
+botón flotante: nueva solicitud.
+tipo de solicitud: permiso, vacaciones, incapacidad, otros(cual).
+fechas de inicio y fin de la solicitud (añadir calendarios)
+motivo: caja de texto grande
+archivo adjunto, obligatorio para incapacidad, opcional para los demás.
+botón grande: enviar solicitud.
+
+todas
+pendientes
+aprobadas
+rechazadas
+historial
+
+notificación: Tu solicitud fue rechazada por RRHH. Revisa la documentación
+
+botón: editar
+botón: reenviar
+
+notificaciones
+
+-------------------------------------------------------------------------------------------------------------------
+FEED SOCIAL.
+
+recursos humanos hace publicaciones, tipo actividades, etc..
+
+-------------------------------------------------------------------------------------------------------------------
+CERTIFICADOS.
+
+añadir una sección de certificados descargables para todos.
+
+-------------------------------------------------------------------------------------------------------------------
+
+PREFERENCIAS DE NOTIFICACIONES.
+
+elegir si prefiere notificación:
+aplicación
+carreo
+whatsapp
+
+-------------------------------------------------------------------------------------------------------------------
+CONFIGURACION
+
+modo claro
+modo oscuro
+idioma
+cerrar sesión
+
